@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "植物疫情监测招投标商机雷达"
+display_name_en: "Plant Epidemic Monitoring Procurement Radar"
+short_description: "查询植物疫情调查、检疫监测及检测预警商机"
+description: "查询植物疫情监测招采线索，按监测对象、寄主植物、区域点位、调查频次、诱捕采样、实验室检测、数据预警、成果验收和金额口径核验，并排除动物疫病、普通农药采购、单纯防治作业、常规农情调查和孤立监测设备采购；默认全国近30天第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $plant-epidemic-monitoring-procurement-radar 查询植物疫情监测商机，并保留对象、寄主、区域点位、方法频次、检测、成果和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天植物疫情监测项目，先看第1页。"
+  - "查云南植物检疫性有害生物普查、监测预警和实验室检测商机。"
+  - "分析近6个月植物疫情监测中标线索，说明监测对象、区域点位、方法频次、成果和金额口径。"
+examples_en:
+  - "Find nationwide plant epidemic monitoring tenders from the past 30 days, starting with page one."
+  - "Find quarantine pest surveys, monitoring, early warning and laboratory testing opportunities in Yunnan."
+  - "Analyze six months of plant epidemic monitoring awards by target, area, site, method, frequency, deliverable and amount basis."
+interface:
+  display_name: "植物疫情监测招投标商机雷达"
+  short_description: "查询植物疫情调查、检疫监测及检测预警商机"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $plant-epidemic-monitoring-procurement-radar 查询植物疫情监测商机。"
